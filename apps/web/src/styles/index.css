@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #EEF1F7;
+  color: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.18);
+  color: #111827;
+}
+
+/* Card base */
+.card {
+  @apply rounded-[22px] bg-white shadow-[0_10px_30px_rgba(99,102,241,0.08)];
+}
+
+/* Scrollbar hide utility */
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Prose overrides for note content */
+.prose-note h1 { @apply text-[28px] font-bold text-[#111827] mb-4; }
+.prose-note h2 { @apply text-[22px] font-bold text-[#111827] mb-3; }
+.prose-note h3 { @apply text-[18px] font-bold text-[#111827] mb-2; }
+.prose-note p { @apply text-[15px] leading-7 text-[#6B7280] mb-4; }
+.prose-note code { @apply rounded-xl bg-[#F3F4F6] px-2 py-0.5 text-[13px] text-[#6366F1] font-mono; }
+.prose-note pre { @apply rounded-2xl bg-[#F8FAFC] p-4 text-[13px] text-[#475569] font-mono overflow-x-auto mb-4; }
+.prose-note ul { @apply list-disc pl-6 mb-4 text-[15px] text-[#6B7280] space-y-2; }
+.prose-note ol { @apply list-decimal pl-6 mb-4 text-[15px] text-[#6B7280] space-y-2; }
+.prose-note blockquote { @apply border-l-[3px] border-[#6366F1] pl-4 italic text-[#6B7280] mb-4; }
